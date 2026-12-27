@@ -1,10 +1,12 @@
 import * as core from '@actions/core'
 import * as github from '@actions/github'
 import * as fs from 'node:fs/promises'
-import GitHubRelease from './types/GitHubRelease'
-import UpdateManifest, { Update } from './types/UpdateManifest'
-import Validator from './validator'
+import UpdateManifest, { Update } from './types/UpdateManifest.js'
+import Validator from './validator.js'
 import { minimatch } from 'minimatch'
+import { components } from '@octokit/openapi-types'
+
+type GitHubRelease = components['schemas']['release']
 
 /**
  * The main function for the action.
@@ -88,12 +90,12 @@ export function generateUpdateManifest(
     let assets = release.assets
     core.debug(
       `Found ${assets.length} assets for release ${release.tag_name}:\n${assets
-        .map(asset => `- ${asset.name}`)
+        .map((asset) => `- ${asset.name}`)
         .join('\n')}`
     )
 
     if (assetFilter) {
-      assets = assets.filter(asset => minimatch(asset.name, assetFilter))
+      assets = assets.filter((asset) => minimatch(asset.name, assetFilter))
       core.debug(`Retained ${assets.length} assets after filtering`)
     }
 

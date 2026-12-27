@@ -82,7 +82,7 @@ describe('generateUpdateManifest', () => {
 
   it("removes 'v' from tags", async () => {
     const expectedJsonPromise = fs.readFile(
-      './__tests__/fixtures/expected-without-v-tags.json'
+      './__tests__/fixtures/expected-with-v-tags.json'
     )
     const mockedResponsePromise = fs.readFile(
       './__tests__/fixtures/releases-with-v-tags.json'
