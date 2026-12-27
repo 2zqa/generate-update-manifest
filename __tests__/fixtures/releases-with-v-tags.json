@@ -382,4 +382,3 @@
     "body": "Version 1.1 - Modloader edition\r\n\r\nPickaxe effective against:\r\n * Furnaces, cobblestone stairs, bricks, redstone ore, iron doors, rails\r\n\r\nAxes effective against:\r\n * Crafting tables, wooden stairs, fences, wooden doors\r\n\r\nMiscellaneous:\r\n * Fences are now placeable like any other block\r\n * Stairs drop themselves instead of the full block"
   }
 ]
-

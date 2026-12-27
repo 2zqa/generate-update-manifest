@@ -1,8 +1,10 @@
 # Generate Update Manifest Action
 
-[![Lint Codebase](https://github.com/2zqa/generate-update-manifest/actions/workflows/linter.yml/badge.svg)](https://github.com/2zqa/generate-update-manifest/actions/workflows/ci.yml)
-[![Continuous Integration](https://github.com/2zqa/generate-update-manifest/actions/workflows/ci.yml/badge.svg)](https://github.com/2zqa/generate-update-manifest/actions/workflows/ci.yml)
-![Code Coverage](./badges/coverage.svg)
+![Linter](https://github.com/2zqa/generate-update-manifest/actions/workflows/linter.yml/badge.svg)
+![CI](https://github.com/2zqa/generate-update-manifest/actions/workflows/ci.yml/badge.svg)
+![Check dist/](https://github.com/2zqa/generate-update-manifest/actions/workflows/check-dist.yml/badge.svg)
+![CodeQL](https://github.com/2zqa/generate-update-manifest/actions/workflows/codeql-analysis.yml/badge.svg)
+![Coverage](./badges/coverage.svg)
 
 This action generates an update manifest file for self distributed Firefox
 addons based on the releases. Recommended to be used with GitHub Pages or any
@@ -66,7 +68,9 @@ This project is licensed under the [MIT License](LICENSE).
 This project welcomes contributions and suggestions. Please open an issue or
 create a pull request to contribute.
 
-This project follows the [Action Versioning](https://github.com/actions/toolkit/blob/master/docs/action-versioning.md) workflow.
+This project follows the
+[Action Versioning](https://github.com/actions/toolkit/blob/master/docs/action-versioning.md)
+workflow.
 
 ## Further reading
 

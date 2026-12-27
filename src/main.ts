@@ -88,12 +88,12 @@ export function generateUpdateManifest(
     let assets = release.assets
     core.debug(
       `Found ${assets.length} assets for release ${release.tag_name}:\n${assets
-        .map(asset => `- ${asset.name}`)
+        .map((asset) => `- ${asset.name}`)
         .join('\n')}`
     )
 
     if (assetFilter) {
-      assets = assets.filter(asset => minimatch(asset.name, assetFilter))
+      assets = assets.filter((asset) => minimatch(asset.name, assetFilter))
       core.debug(`Retained ${assets.length} assets after filtering`)
     }
 

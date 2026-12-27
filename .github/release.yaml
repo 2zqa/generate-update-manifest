@@ -14,4 +14,4 @@ changelog:
         - npm
     - title: Other
       labels:
-        - "*"
+        - '*'
