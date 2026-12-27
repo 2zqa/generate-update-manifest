@@ -28,14 +28,14 @@ jobs:
       # The fetch-depth and fetch-tags options are required
       - name: Checkout
         id: checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
         with:
           fetch-depth: 0
           fetch-tags: true
 
       - name: Check Version
         id: check-version
-        uses: issue-ops/semver@v0.2.2
+        uses: issue-ops/semver@v3.0.0
         with:
           check-only: true
           manifest-path: ${{ env.MANIFEST_PATH }}
