@@ -1,7 +1,7 @@
 {
   "name": "generate-update-manifest",
   "description": "GitHub action to generate update manifest files for self distributed Firefox addons",
-  "version": "1.1.2",
+  "version": "1.1.3",
   "author": "2zqa",
   "type": "module",
   "private": true,
