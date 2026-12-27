@@ -2,6 +2,8 @@ name: Continuous Integration
 
 on:
   pull_request:
+    branches:
+      - main
   push:
     branches:
       - main
@@ -17,11 +19,11 @@ jobs:
     steps:
       - name: Checkout
         id: checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
 
       - name: Setup Node.js
         id: setup-node
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v6
         with:
           node-version-file: .node-version
           cache: npm
@@ -49,16 +51,14 @@ jobs:
     steps:
       - name: Checkout
         id: checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
 
       - name: Test Local Action
         id: test-action
         uses: ./
         with:
-          addon-id: '{7b4acf72-c67f-4bf3-bc50-4453cd2eece0}'
-          repository: 'gorhill/uBlock'
-          asset-filter: '*.firefox.signed.xpi'
+          milliseconds: 2000
 
       - name: Print Output
         id: output
-        run: cat "${{ steps.test-action.outputs.manifest }}"
+        run: echo "${{ steps.test-action.outputs.time }}"

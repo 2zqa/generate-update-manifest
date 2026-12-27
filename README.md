@@ -72,5 +72,3 @@ This project follows the [Action Versioning](https://github.com/actions/toolkit/
 
 - How to enable and test updates for your extension:
   https://extensionworkshop.com/documentation/manage/updating-your-extension/
-- Example addon that uses this action:
-  https://github.com/2zqa/startpagina-private
