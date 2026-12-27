@@ -20,7 +20,7 @@ repositories are not publicly accessible.
 **Required** The
 [ID of the addon](https://extensionworkshop.com/documentation/develop/extensions-and-the-add-on-id/).
 Can be found under the technical details section in the extension overview on
-https://addons.mozilla.org. For example:
+[addons.mozilla.org](https://addons.mozilla.org). For example:
 `{f05c7275-f183-4f0a-87ed-e3e61fc9ae0a}` or `uBlock0@raymondhill.net`.
 
 ### `output-file`
@@ -74,5 +74,4 @@ workflow.
 
 ## Further reading
 
-- How to enable and test updates for your extension:
-  https://extensionworkshop.com/documentation/manage/updating-your-extension/
+- [How to enable and test updates for your extension](https://extensionworkshop.com/documentation/manage/updating-your-extension/)
