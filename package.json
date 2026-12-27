@@ -40,7 +40,9 @@
   },
   "license": "MIT",
   "dependencies": {
-    "@actions/core": "^3.0.1"
+    "@actions/core": "^3.0.1",
+    "@actions/github": "^9.1.1",
+    "minimatch": "^11.0.28"
   },
   "devDependencies": {
     "@eslint/compat": "^2.1.1",
@@ -48,6 +50,7 @@
     "@eslint/js": "^10.0.1",
     "@github/local-action": "^7.0.1",
     "@jest/globals": "^30.5.2",
+    "@octokit/openapi-types": "^30.0.0",
     "@rollup/plugin-commonjs": "^29.1.2",
     "@rollup/plugin-node-resolve": "^16.1.0",
     "@rollup/plugin-typescript": "^12.4.0",
